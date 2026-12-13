@@ -3,6 +3,7 @@ import argparse
 from datetime import date, datetime, time, timedelta, timezone
 import json
 import os
+from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -50,6 +51,57 @@ def fetch(url, headers):
         return json.load(response)
 
 
+def relative_return(stock, benchmark):
+    if not all(row.get(t) is not None for row in (stock, benchmark) for t in ('09:00', '10:00')):
+        return None
+    return (stock['10:00']['close'] / stock['09:00']['close']
+            - benchmark['10:00']['close'] / benchmark['09:00']['close'])
+
+
+def alpaca_keys():
+    names = ('APCA_API_KEY_ID', 'APCA_API_SECRET_KEY')
+    values = {}
+    if (local := os.getenv('LOCALAPPDATA')):
+        try:
+            lines = (Path(local) / 'GapWatch' / '.env').read_text(encoding='utf-8-sig').splitlines()
+        except FileNotFoundError:
+            lines = []
+        for line in lines:
+            if line.lstrip().startswith('#'):
+                continue
+            name, sep, value = line.partition('=')
+            if sep and name.strip() in names:
+                value = value.strip()
+                if len(value) >= 2 and value[0] in "\"'" and value[-1] == value[0]:
+                    value = value[1:-1]
+                values[name.strip()] = value or None
+    return {name: os.getenv(name) or values.get(name) for name in names}
+
+
+def audit_prices(symbols, sessions, keys, loader=fetch):
+    eastern = ZoneInfo('America/New_York')
+    grouped = {s: [] for s in symbols}
+    sessions = sorted(set(sessions))
+    for session in sessions:
+        day = date.fromisoformat(session)
+        params = dict(symbols=','.join(symbols), timeframe='1Min', feed='sip', adjustment='raw',
+                      start=datetime.combine(day, time(8, 55), eastern).isoformat(),
+                      end=datetime.combine(day, time(10), eastern).isoformat())
+        while True:
+            data = loader('https://data.alpaca.markets/v2/stocks/bars?' + urlencode(params),
+                          {name.replace('_', '-'): value for name, value in keys.items()})
+            for symbol, rows in (data.get('bars') or {}).items():
+                grouped[symbol].extend(rows)
+            if not (token := data.get('next_page_token')):
+                break
+            params['page_token'] = token
+    output = {symbol: coverage(bars, sessions) for symbol, bars in grouped.items()}
+    output = {'feed': 'sip', 'complete_pairs': sum(row['09:00'] is not None and row['10:00'] is not None
+              for rows in output.values() for row in rows), 'expected_pairs': len(symbols) * len(sessions),
+              'symbols': output}
+    return output
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
@@ -67,31 +119,13 @@ def main():
         data = fetch(f'https://data.sec.gov/submissions/CIK{args.cik:010}.json', {'User-Agent': agent})
         output = overnight_filings(data['filings']['recent'], args.cik, args.start, args.cutoff)
     else:
-        keys = {k: os.getenv(k) for k in ('APCA_API_KEY_ID', 'APCA_API_SECRET_KEY')}
+        keys = alpaca_keys()
         if not all(keys.values()):
             parser.error('Set APCA_API_KEY_ID and APCA_API_SECRET_KEY in your environment')
         symbols = list(dict.fromkeys(s.strip().upper() for s in args.symbols.split(',') if s.strip()))
         if not symbols:
             parser.error('Specify at least one symbol')
-        eastern = ZoneInfo('America/New_York')
-        grouped = {s: [] for s in symbols}
-        sessions = sorted(set(args.sessions))
-        for session in sessions:
-            day = date.fromisoformat(session)
-            params = dict(symbols=','.join(symbols), timeframe='1Min', feed='sip', adjustment='raw',
-                          start=datetime.combine(day, time(8, 55), eastern).isoformat(),
-                          end=datetime.combine(day, time(10), eastern).isoformat())
-            while True:
-                data = fetch('https://data.alpaca.markets/v2/stocks/bars?' + urlencode(params), keys)
-                for symbol, rows in (data.get('bars') or {}).items():
-                    grouped[symbol].extend(rows)
-                if not (token := data.get('next_page_token')):
-                    break
-                params['page_token'] = token
-        output = {symbol: coverage(bars, sessions) for symbol, bars in grouped.items()}
-        output = {'feed': 'sip', 'complete_pairs': sum(row['09:00'] is not None and row['10:00'] is not None
-                  for rows in output.values() for row in rows), 'expected_pairs': len(symbols) * len(sessions),
-                  'symbols': output}
+        output = audit_prices(symbols, args.sessions, keys)
     print(json.dumps(output, indent=2))
 
 

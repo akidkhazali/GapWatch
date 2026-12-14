@@ -19,7 +19,8 @@ def midpoint(rows, cutoff, *, strict=False):
                 and (not strict or timestamp(q['t']) < cutoff)
                 and 0 < q['bp'] <= q['ap'] and q['bs'] > 0 and q['as'] > 0)
     q = max(eligible, key=lambda q: q['t'], default=None)
-    return {'close': (q['bp'] + q['ap']) / 2, 'quote_time': q['t']} if q else None
+    return {'close': (q['bp'] + q['ap']) / 2, 'quote_time': q['t'],
+            'bid': q['bp'], 'ask': q['ap']} if q else None
 
 
 def quote_snapshots(day, keys, cutoffs):

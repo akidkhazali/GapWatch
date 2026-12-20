@@ -15,7 +15,8 @@ from coverage_pilot import ET
 ROOT = Path(os.environ['LOCALAPPDATA']) / 'GapWatch'
 CACHE = ROOT / 'archive-sip-bars-v1'
 START, END = '2024-12-12', '2026-12-12'
-CHANGES = [('2026-09-21','BE ILMN P','TAP TTD BLDR'),('2026-10-01','VYLR',''),('2026-10-06','TWLO','CTVA WBD'),('2026-11-04','OKTA','KVUE'),('2026-12-02','SN','AES')]
+# Oct 6 includes the PSKY -> SKYD symbol change, separate from WBD's removal.
+CHANGES = [('2026-09-21','BE ILMN P','TAP TTD BLDR'),('2026-10-01','VYLR',''),('2026-10-06','TWLO SKYD','CTVA WBD PSKY'),('2026-11-04','OKTA','KVUE'),('2026-12-02','SN','AES')]
 
 def membership():
     with (ROOT/'membership.csv').open() as f:

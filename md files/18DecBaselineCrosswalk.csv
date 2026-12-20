@@ -1,0 +1,504 @@
+local_ticker,status,sec_cik_current,sec_issuer_current,spy_issuer_2025_12_31,spy_isin
+A,candidate_only,1090872,"AGILENT TECHNOLOGIES, INC.",Agilent Technologies Inc,US00846U1016
+AAPL,candidate_only,320193,Apple Inc.,Apple Inc,US0378331005
+ABBV,candidate_only,1551152,AbbVie Inc.,AbbVie Inc,US00287Y1091
+ABNB,candidate_only,1559720,"Airbnb, Inc.",Airbnb Inc,US0090661010
+ABT,candidate_only,1800,ABBOTT LABORATORIES,Abbott Laboratories,US0028241000
+ACGL,candidate_only,947484,ARCH CAPITAL GROUP LTD.,Arch Capital Group Ltd,BMG0450A1053
+ACN,candidate_only,1467373,Accenture plc,Accenture PLC,IE00B4BNMY34
+ADBE,candidate_only,796343,ADOBE INC.,Adobe Inc,US00724F1012
+ADI,candidate_only,6281,ANALOG DEVICES INC,Analog Devices Inc,US0326541051
+ADM,candidate_only,7084,Archer-Daniels-Midland Co,Archer-Daniels-Midland Co,US0394831020
+ADP,candidate_only,8670,AUTOMATIC DATA PROCESSING INC,Automatic Data Processing Inc,US0530151036
+ADSK,candidate_only,769397,"Autodesk, Inc.",Autodesk Inc,US0527691069
+AEE,candidate_only,1002910,AMEREN CORP,Ameren Corp,US0236081024
+AEP,candidate_only,4904,AMERICAN ELECTRIC POWER CO INC,American Electric Power Co Inc,US0255371017
+AES,unresolved,,,,
+AFL,candidate_only,4977,AFLAC INC,Aflac Inc,US0010551028
+AIG,candidate_only,5272,"AMERICAN INTERNATIONAL GROUP, INC.",American International Group Inc,US0268747849
+AIZ,candidate_only,1267238,"ASSURANT, INC.",Assurant Inc,US04621X1081
+AJG,candidate_only,354190,Arthur J. Gallagher & Co.,Arthur J Gallagher & Co,US3635761097
+AKAM,candidate_only,1086222,AKAMAI TECHNOLOGIES INC,Akamai Technologies Inc,US00971T1016
+ALB,candidate_only,915913,ALBEMARLE CORP,Albemarle Corp,US0126531013
+ALGN,candidate_only,1097149,ALIGN TECHNOLOGY INC,Align Technology Inc,US0162551016
+ALL,unresolved,899051,ALLSTATE CORP,,
+ALLE,candidate_only,1579241,Allegion plc,Allegion plc,IE00BFRT3W74
+AMAT,unresolved,6951,APPLIED MATERIALS INC /DE,,
+AMCR,candidate_only,1748790,Amcor plc,Amcor PLC,JE00BJ1F3079
+AMD,candidate_only,2488,ADVANCED MICRO DEVICES INC,Advanced Micro Devices Inc,US0079031078
+AME,candidate_only,1037868,AMETEK INC/,AMETEK Inc,US0311001004
+AMGN,candidate_only,318154,AMGEN INC,Amgen Inc,US0311621009
+AMP,candidate_only,820027,AMERIPRISE FINANCIAL INC,Ameriprise Financial Inc,US03076C1062
+AMT,unresolved,1053507,AMERICAN TOWER CORP /MA/,,
+AMZN,candidate_only,1018724,AMAZON COM INC,Amazon.com Inc,US0231351067
+ANET,candidate_only,1596532,"Arista Networks, Inc.",Arista Networks Inc,US0404132054
+AON,candidate_only,315293,Aon plc,Aon PLC,IE00BLP1HW54
+AOS,unresolved,91142,SMITH A O CORP,,
+APA,candidate_only,1841666,APA Corp,APA Corp,US03743Q1085
+APD,unresolved,2969,"Air Products & Chemicals, Inc.",,
+APH,unresolved,820313,AMPHENOL CORP /DE/,,
+APO,candidate_only,1858681,"Apollo Global Management, Inc.",Apollo Global Management Inc,US03769M1062
+APP,candidate_only,1751008,AppLovin Corp,AppLovin Corp,US03831W1080
+APTV,candidate_only,1521332,Aptiv PLC,Aptiv PLC,JE00BTDN8H13
+ARE,candidate_only,1035443,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",Alexandria Real Estate Equities Inc,US0152711091
+ARES,candidate_only,1176948,Ares Management Corp,Ares Management Corp,US03990B1017
+ATO,candidate_only,731802,ATMOS ENERGY CORP,Atmos Energy Corp,US0495601058
+AVB,unresolved,,,,
+AVGO,candidate_only,1730168,Broadcom Inc.,Broadcom Inc,US11135F1012
+AVY,candidate_only,8818,Avery Dennison Corp,Avery Dennison Corp,US0536111091
+AWK,unresolved,1410636,"American Water Works Company, Inc.",,
+AXON,candidate_only,1069183,"AXON ENTERPRISE, INC.",Axon Enterprise Inc,US05464C1018
+AXP,candidate_only,4962,AMERICAN EXPRESS CO,American Express Co,US0258161092
+AZO,candidate_only,866787,AUTOZONE INC,AutoZone Inc,US0533321024
+BA,unresolved,12927,BOEING CO,,
+BAC,unresolved,70858,BANK OF AMERICA CORP /DE/,,
+BALL,candidate_only,9389,BALL Corp,Ball Corp,US0584981064
+BAX,candidate_only,10456,BAXTER INTERNATIONAL INC,Baxter International Inc,US0718131099
+BBY,candidate_only,764478,BEST BUY CO INC,Best Buy Co Inc,US0865161014
+BDX,candidate_only,10795,BECTON DICKINSON & CO,Becton Dickinson & Co,US0758871091
+BEN,unresolved,38777,FRANKLIN TEMPLETON INC,,
+BF.B,candidate_only,14693,BROWN FORMAN CORP,Brown-Forman Corp,US1156372096
+BG,candidate_only,1996862,Bunge Global SA,Bunge Global SA,CH1300646267
+BIIB,candidate_only,875045,BIOGEN INC.,Biogen Inc,US09062X1037
+BK,unresolved,,,,
+BKNG,candidate_only,1075531,Booking Holdings Inc.,Booking Holdings Inc,US09857L1089
+BKR,candidate_only,1701605,Baker Hughes Co,Baker Hughes Co,US05722G1004
+BLDR,candidate_only,1316835,"Builders FirstSource, Inc.",Builders FirstSource Inc,US12008R1077
+BLK,candidate_only,2012383,"BlackRock, Inc.",Blackrock Inc,US09290D1019
+BMY,candidate_only,14272,BRISTOL MYERS SQUIBB CO,Bristol-Myers Squibb Co,US1101221083
+BR,candidate_only,1383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",Broadridge Financial Solutions Inc,US11133T1034
+BRK.B,candidate_only,1067983,BERKSHIRE HATHAWAY INC,Berkshire Hathaway Inc,US0846707026
+BRO,candidate_only,79282,"BROWN & BROWN, INC.",Brown & Brown Inc,US1152361010
+BSX,candidate_only,885725,BOSTON SCIENTIFIC CORP,Boston Scientific Corp,US1011371077
+BX,candidate_only,1393818,Blackstone Inc.,Blackstone Inc,US09260D1072
+BXP,candidate_only,1037540,"BXP, Inc.",BXP Inc,US1011211018
+C,candidate_only,831001,CITIGROUP INC,Citigroup Inc,US1729674242
+CAG,candidate_only,23217,CONAGRA BRANDS INC.,Conagra Brands Inc,US2058871029
+CAH,candidate_only,721371,CARDINAL HEALTH INC,Cardinal Health Inc,US14149Y1082
+CARR,candidate_only,1783180,CARRIER GLOBAL Corp,Carrier Global Corp,US14448C1045
+CAT,candidate_only,18230,CATERPILLAR INC,Caterpillar Inc,US1491231015
+CB,candidate_only,896159,Chubb Ltd,Chubb Ltd,CH0044328745
+CBOE,candidate_only,1374310,"Cboe Global Markets, Inc.",Cboe Global Markets Inc,US12503M1080
+CBRE,candidate_only,1138118,"CBRE GROUP, INC.",CBRE Group Inc,US12504L1098
+CCI,candidate_only,1051470,CROWN CASTLE INC.,Crown Castle Inc,US22822V1017
+CCL,unresolved,815097,Carnival Corp Ltd.,,
+CDNS,candidate_only,813672,CADENCE DESIGN SYSTEMS INC,Cadence Design Systems Inc,US1273871087
+CDW,unresolved,1402057,CDW Corp,,
+CEG,candidate_only,1868275,Constellation Energy Corp,Constellation Energy Corp,US21037T1097
+CF,candidate_only,1324404,"CF Industries Holdings, Inc.",CF Industries Holdings Inc,US1252691001
+CFG,unresolved,759944,CITIZENS FINANCIAL GROUP INC/RI,,
+CHD,unresolved,313927,CHURCH & DWIGHT CO INC /DE/,,
+CHRW,candidate_only,1043277,"C. H. ROBINSON WORLDWIDE, INC.",CH Robinson Worldwide Inc,US12541W2098
+CHTR,unresolved,1091667,"CHARTER COMMUNICATIONS, INC. /MO/",,
+CI,unresolved,1739940,Cigna Group,,
+CINF,candidate_only,20286,CINCINNATI FINANCIAL CORP,Cincinnati Financial Corp,US1720621010
+CL,candidate_only,21665,COLGATE PALMOLIVE CO,Colgate-Palmolive Co,US1941621039
+CLX,unresolved,21076,CLOROX CO /DE/,,
+CMCSA,candidate_only,1166691,COMCAST CORP,Comcast Corp,US20030N1019
+CME,candidate_only,1156375,CME GROUP INC.,CME Group Inc,US12572Q1058
+CMG,candidate_only,1058090,CHIPOTLE MEXICAN GRILL INC,Chipotle Mexican Grill Inc,US1696561059
+CMI,candidate_only,26172,CUMMINS INC,Cummins Inc,US2310211063
+CMS,candidate_only,811156,CMS ENERGY CORP,CMS Energy Corp,US1258961002
+CNC,candidate_only,1071739,CENTENE CORP,Centene Corp,US15135B1017
+CNP,candidate_only,1130310,CENTERPOINT ENERGY INC,CenterPoint Energy Inc,US15189T1079
+COF,candidate_only,927628,CAPITAL ONE FINANCIAL CORP,Capital One Financial Corp,US14040H1059
+COIN,candidate_only,1679788,"Coinbase Global, Inc.",Coinbase Global Inc,US19260Q1076
+COO,unresolved,711404,"COOPER COMPANIES, INC.",,
+COP,candidate_only,1163165,CONOCOPHILLIPS,ConocoPhillips,US20825C1045
+COR,candidate_only,1140859,"Cencora, Inc.",Cencora Inc,US03073E1055
+COST,unresolved,909832,COSTCO WHOLESALE CORP /NEW,,
+CPAY,candidate_only,1175454,"CORPAY, INC.",Corpay Inc,US2199481068
+CPB,unresolved,16732,CAMPBELL'S Co,,
+CPRT,candidate_only,900075,COPART INC,Copart Inc,US2172041061
+CPT,candidate_only,906345,CAMDEN PROPERTY TRUST,Camden Property Trust,US1331311027
+CRH,unresolved,849395,CRH PUBLIC LTD CO,,
+CRL,candidate_only,1100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",Charles River Laboratories International Inc,US1598641074
+CRM,candidate_only,1108524,"Salesforce, Inc.",Salesforce Inc,US79466L3024
+CRWD,candidate_only,1535527,"CrowdStrike Holdings, Inc.",Crowdstrike Holdings Inc,US22788C1053
+CSCO,candidate_only,858877,"CISCO SYSTEMS, INC.",Cisco Systems Inc,US17275R1023
+CSGP,candidate_only,1057352,"COSTAR GROUP, INC.",CoStar Group Inc,US22160N1090
+CSX,candidate_only,277948,CSX CORP,CSX Corp,US1264081035
+CTAS,candidate_only,723254,CINTAS CORP,Cintas Corp,US1729081059
+CTRA,unresolved,,,,
+CTSH,candidate_only,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,Cognizant Technology Solutions Corp,US1924461023
+CTVA,candidate_only,1755672,"Corteva, Inc.",Corteva Inc,US22052L1044
+CVNA,candidate_only,1690820,CARVANA CO.,Carvana Co,US1468691027
+CVS,candidate_only,64803,CVS HEALTH Corp,CVS Health Corp,US1266501006
+CVX,candidate_only,93410,CHEVRON CORP,Chevron Corp,US1667641005
+D,candidate_only,715957,"DOMINION ENERGY, INC",Dominion Energy Inc,US25746U1097
+DAL,candidate_only,27904,"DELTA AIR LINES, INC.",Delta Air Lines Inc,US2473617023
+DASH,candidate_only,1792789,"DoorDash, Inc.",DoorDash Inc,US25809K1051
+DAY,unresolved,,,,
+DD,candidate_only,1666700,"DuPont de Nemours, Inc.",DuPont de Nemours Inc,US26614N1028
+DDOG,candidate_only,1561550,"Datadog, Inc.",Datadog Inc,US23804L1035
+DE,candidate_only,315189,DEERE & CO,Deere & Co,US2441991054
+DECK,candidate_only,910521,DECKERS OUTDOOR CORP,Deckers Outdoor Corp,US2435371073
+DELL,candidate_only,1571996,Dell Technologies Inc.,Dell Technologies Inc,US24703L2025
+DG,candidate_only,29534,DOLLAR GENERAL CORP,Dollar General Corp,US2566771059
+DGX,candidate_only,1022079,QUEST DIAGNOSTICS INC,Quest Diagnostics Inc,US74834L1008
+DHI,unresolved,882184,HORTON D R INC /DE/,,
+DHR,unresolved,313616,DANAHER CORP /DE/,,
+DIS,unresolved,1744489,Walt Disney Co,,
+DLR,candidate_only,1297996,"DIGITAL REALTY TRUST, INC.",Digital Realty Trust Inc,US2538681030
+DLTR,candidate_only,935703,"DOLLAR TREE, INC.",Dollar Tree Inc,US2567461080
+DOC,candidate_only,765880,"HEALTHPEAK PROPERTIES, INC.",Healthpeak Properties Inc,US42250P1030
+DOV,candidate_only,29905,DOVER Corp,Dover Corp,US2600031080
+DOW,candidate_only,1751788,DOW INC.,Dow Inc,US2605571031
+DPZ,candidate_only,1286681,DOMINOS PIZZA INC,Domino's Pizza Inc,US25754A2015
+DRI,candidate_only,940944,DARDEN RESTAURANTS INC,Darden Restaurants Inc,US2371941053
+DTE,candidate_only,936340,DTE ENERGY CO,DTE Energy Co,US2333311072
+DUK,candidate_only,1326160,Duke Energy CORP,Duke Energy Corp,US26441C2044
+DVA,candidate_only,927066,DAVITA INC.,DaVita Inc,US23918K1088
+DVN,unresolved,1090012,DEVON ENERGY CORP/DE,,
+DXCM,candidate_only,1093557,DEXCOM INC,Dexcom Inc,US2521311074
+EA,unresolved,,,,
+EBAY,candidate_only,1065088,EBAY INC,eBay Inc,US2786421030
+ECL,candidate_only,31462,ECOLAB INC.,Ecolab Inc,US2788651006
+ED,candidate_only,1047862,CONSOLIDATED EDISON INC,Consolidated Edison Inc,US2091151041
+EFX,candidate_only,33185,EQUIFAX INC,Equifax Inc,US2944291051
+EG,candidate_only,1095073,"EVEREST GROUP, LTD.",Everest Group Ltd,BMG3223R1088
+EIX,candidate_only,827052,EDISON INTERNATIONAL,Edison International,US2810201077
+EL,unresolved,1001250,ESTEE LAUDER COMPANIES INC,,
+ELV,candidate_only,1156039,"Elevance Health, Inc.",Elevance Health Inc,US0367521038
+EME,candidate_only,105634,"EMCOR Group, Inc.",EMCOR Group Inc,US29084Q1004
+EMR,candidate_only,32604,EMERSON ELECTRIC CO,Emerson Electric Co,US2910111044
+EOG,candidate_only,821189,EOG RESOURCES INC,EOG Resources Inc,US26875P1012
+EPAM,candidate_only,1352010,"EPAM Systems, Inc.",EPAM Systems Inc,US29414B1044
+EQIX,candidate_only,1101239,EQUINIX INC,Equinix Inc,US29444U7000
+EQR,unresolved,,,,
+EQT,candidate_only,33213,EQT Corp,EQT Corp,US26884L1098
+ERIE,candidate_only,922621,ERIE INDEMNITY CO,Erie Indemnity Co,US29530P1021
+ES,candidate_only,72741,EVERSOURCE ENERGY,Eversource Energy,US30040W1080
+ESS,candidate_only,920522,"ESSEX PROPERTY TRUST, INC.",Essex Property Trust Inc,US2971781057
+ETN,candidate_only,1551182,Eaton Corp plc,Eaton Corp PLC,IE00B8KQN827
+ETR,unresolved,65984,ENTERGY CORP /DE/,,
+EVRG,candidate_only,1711269,"Evergy, Inc.",Evergy Inc,US30034W1062
+EW,candidate_only,1099800,Edwards Lifesciences Corp,Edwards Lifesciences Corp,US28176E1082
+EXC,candidate_only,1109357,EXELON CORP,Exelon Corp,US30161N1019
+EXE,candidate_only,895126,EXPAND ENERGY Corp,Expand Energy Corp,US1651677353
+EXPD,candidate_only,746515,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,Expeditors International of Washington Inc,US3021301094
+EXPE,candidate_only,1324424,"Expedia Group, Inc.",Expedia Group Inc,US30212P3038
+EXR,candidate_only,1289490,Extra Space Storage Inc.,Extra Space Storage Inc,US30225T1025
+F,candidate_only,37996,FORD MOTOR CO,Ford Motor Co,US3453708600
+FANG,candidate_only,1539838,"Diamondback Energy, Inc.",Diamondback Energy Inc,US25278X1090
+FAST,candidate_only,815556,FASTENAL CO,Fastenal Co,US3119001044
+FCX,candidate_only,831259,FREEPORT-MCMORAN INC,Freeport-McMoRan Inc,US35671D8570
+FDS,candidate_only,1013237,FACTSET RESEARCH SYSTEMS INC,FactSet Research Systems Inc,US3030751057
+FDX,candidate_only,1048911,FEDEX CORP,FedEx Corp,US31428X1063
+FE,candidate_only,1031296,FIRSTENERGY CORP,FirstEnergy Corp,US3379321074
+FFIV,candidate_only,1048695,"F5, INC.",F5 Inc,US3156161024
+FICO,candidate_only,814547,FAIR ISAAC CORP,Fair Isaac Corp,US3032501047
+FIS,candidate_only,1136893,"Fidelity National Information Services, Inc.",Fidelity National Information Services Inc,US31620M1062
+FISV,candidate_only,798354,FISERV INC,Fiserv Inc,US3377381088
+FITB,candidate_only,35527,FIFTH THIRD BANCORP,Fifth Third Bancorp,US3167731005
+FIX,candidate_only,1035983,COMFORT SYSTEMS USA INC,Comfort Systems USA Inc,US1999081045
+FOX,unresolved,1754301,Fox Corp,,
+FOXA,unresolved,1754301,Fox Corp,,
+FRT,candidate_only,34903,FEDERAL REALTY INVESTMENT TRUST,Federal Realty Investment Trust,US3137451015
+FSLR,candidate_only,1274494,"FIRST SOLAR, INC.",First Solar Inc,US3364331070
+FTNT,candidate_only,1262039,"Fortinet, Inc.",Fortinet Inc,US34959E1091
+FTV,candidate_only,1659166,Fortive Corp,Fortive Corp,US34959J1088
+GD,candidate_only,40533,GENERAL DYNAMICS CORP,General Dynamics Corp,US3695501086
+GDDY,candidate_only,1609711,GoDaddy Inc.,GoDaddy Inc,US3802371076
+GE,candidate_only,40545,GENERAL ELECTRIC CO,General Electric Co,US3696043013
+GEHC,candidate_only,1932393,GE HealthCare Technologies Inc.,GE HealthCare Technologies Inc,US36266G1076
+GEN,candidate_only,849399,Gen Digital Inc.,Gen Digital Inc,US6687711084
+GEV,candidate_only,1996810,GE Vernova Inc.,GE Vernova Inc,US36828A1016
+GILD,candidate_only,882095,"GILEAD SCIENCES, INC.",Gilead Sciences Inc,US3755581036
+GIS,candidate_only,40704,GENERAL MILLS INC,General Mills Inc,US3703341046
+GL,candidate_only,320335,GLOBE LIFE INC.,Globe Life Inc,US37959E1029
+GLW,unresolved,24741,CORNING INC /NY,,
+GM,candidate_only,1467858,General Motors Co,General Motors Co,US37045V1008
+GNRC,candidate_only,1474735,GENERAC HOLDINGS INC.,Generac Holdings Inc,US3687361044
+GOOG,unresolved,1652044,Alphabet Inc.,,
+GOOGL,unresolved,1652044,Alphabet Inc.,,
+GPC,candidate_only,40987,GENUINE PARTS CO,Genuine Parts Co,US3724601055
+GPN,candidate_only,1123360,GLOBAL PAYMENTS INC,Global Payments Inc,US37940X1028
+GRMN,candidate_only,1121788,GARMIN LTD,Garmin Ltd,CH0114405324
+GS,unresolved,886982,GOLDMAN SACHS GROUP INC,,
+GWW,candidate_only,277135,"W.W. GRAINGER, INC.",WW Grainger Inc,US3848021040
+HAL,candidate_only,45012,HALLIBURTON CO,Halliburton Co,US4062161017
+HAS,candidate_only,46080,"HASBRO, INC.",Hasbro Inc,US4180561072
+HBAN,unresolved,49196,HUNTINGTON BANCSHARES INC /MD/,,
+HCA,candidate_only,860730,"HCA Healthcare, Inc.",HCA Healthcare Inc,US40412C1018
+HD,unresolved,354950,"HOME DEPOT, INC.",,
+HIG,unresolved,874766,"HARTFORD INSURANCE GROUP, INC.",,
+HII,candidate_only,1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",Huntington Ingalls Industries Inc,US4464131063
+HLT,candidate_only,1585689,Hilton Worldwide Holdings Inc.,Hilton Worldwide Holdings Inc,US43300A2033
+HOLX,unresolved,,,,
+HON,candidate_only,773840,HONEYWELL INTERNATIONAL INC,Honeywell International Inc,US4385161066
+HOOD,candidate_only,1783879,"Robinhood Markets, Inc.",Robinhood Markets Inc,US7707001027
+HPE,candidate_only,1645590,Hewlett Packard Enterprise Co,Hewlett Packard Enterprise Co,US42824C1099
+HPQ,candidate_only,47217,HP INC,HP Inc,US40434L1052
+HRL,unresolved,48465,HORMEL FOODS CORP /DE/,,
+HSIC,candidate_only,1000228,HENRY SCHEIN INC,Henry Schein Inc,US8064071025
+HST,candidate_only,1070750,"HOST HOTELS & RESORTS, INC.",Host Hotels & Resorts Inc,US44107P1049
+HSY,unresolved,47111,HERSHEY CO,,
+HUBB,candidate_only,48898,HUBBELL INC,Hubbell Inc,US4435106079
+HUM,candidate_only,49071,HUMANA INC,Humana Inc,US4448591028
+HWM,candidate_only,4281,Howmet Aerospace Inc.,Howmet Aerospace Inc,US4432011082
+IBKR,candidate_only,1381197,"Interactive Brokers Group, Inc.",Interactive Brokers Group Inc,US45841N1072
+IBM,candidate_only,51143,INTERNATIONAL BUSINESS MACHINES CORP,International Business Machines Corp,US4592001014
+ICE,candidate_only,1571949,"Intercontinental Exchange, Inc.",Intercontinental Exchange Inc,US45866F1049
+IDXX,unresolved,874716,IDEXX LABORATORIES INC /DE,,
+IEX,unresolved,832101,IDEX CORP /DE/,,
+IFF,candidate_only,51253,INTERNATIONAL FLAVORS & FRAGRANCES INC,International Flavors & Fragrances Inc,US4595061015
+INCY,candidate_only,879169,INCYTE CORP,Incyte Corp,US45337C1027
+INTC,candidate_only,50863,INTEL CORP,Intel Corp,US4581401001
+INTU,candidate_only,896878,INTUIT INC.,Intuit Inc,US4612021034
+INVH,candidate_only,1687229,Invitation Homes Inc.,Invitation Homes Inc,US46187W1071
+IP,unresolved,51434,INTERNATIONAL PAPER CO /NEW/,,
+IQV,candidate_only,1478242,IQVIA HOLDINGS INC.,IQVIA Holdings Inc,US46266C1053
+IR,candidate_only,1699150,Ingersoll Rand Inc.,Ingersoll Rand Inc,US45687V1061
+IRM,candidate_only,1020569,IRON MOUNTAIN INC,Iron Mountain Inc,US46284V1017
+ISRG,candidate_only,1035267,INTUITIVE SURGICAL INC,Intuitive Surgical Inc,US46120E6023
+IT,candidate_only,749251,GARTNER INC,Gartner Inc,US3666511072
+ITW,candidate_only,49826,ILLINOIS TOOL WORKS INC,Illinois Tool Works Inc,US4523081093
+IVZ,candidate_only,914208,Invesco Ltd.,Invesco Ltd,BMG491BT1088
+J,candidate_only,52988,JACOBS SOLUTIONS INC.,Jacobs Solutions Inc,US46982L1089
+JBHT,unresolved,728535,HUNT J B TRANSPORT SERVICES INC,,
+JBL,candidate_only,898293,JABIL INC,Jabil Inc,US4663131039
+JCI,candidate_only,833444,Johnson Controls International plc,Johnson Controls International plc,IE00BY7QL619
+JKHY,candidate_only,779152,JACK HENRY & ASSOCIATES INC,Jack Henry & Associates Inc,US4262811015
+JNJ,candidate_only,200406,JOHNSON & JOHNSON,Johnson & Johnson,US4781601046
+JPM,candidate_only,19617,JPMORGAN CHASE & CO,JPMorgan Chase & Co,US46625H1005
+KDP,candidate_only,1418135,Keurig Dr Pepper Inc.,Keurig Dr Pepper Inc,US49271V1008
+KEY,unresolved,91576,KEYCORP /NEW/,,
+KEYS,candidate_only,1601046,"Keysight Technologies, Inc.",Keysight Technologies Inc,US49338L1035
+KHC,unresolved,1637459,Kraft Heinz Co,,
+KIM,candidate_only,879101,KIMCO REALTY CORP,Kimco Realty Corp,US49446R1095
+KKR,candidate_only,1404912,KKR & Co. Inc.,KKR & Co Inc,US48251W1045
+KLAC,candidate_only,319201,KLA CORP,KLA Corp,US4824801009
+KMB,candidate_only,55785,KIMBERLY CLARK CORP,Kimberly-Clark Corp,US4943681035
+KMI,candidate_only,1506307,"KINDER MORGAN, INC.",Kinder Morgan Inc,US49456B1017
+KO,unresolved,21344,COCA COLA CO,,
+KR,unresolved,56873,KROGER CO,,
+KVUE,unresolved,,,,
+L,candidate_only,60086,LOEWS CORP,Loews Corp,US5404241086
+LDOS,candidate_only,1336920,"Leidos Holdings, Inc.",Leidos Holdings Inc,US5253271028
+LEN,unresolved,920760,LENNAR CORP /NEW/,,
+LH,candidate_only,920148,LABCORP HOLDINGS INC.,Labcorp Holdings Inc,US5049221055
+LHX,unresolved,202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",,
+LII,candidate_only,1069202,LENNOX INTERNATIONAL INC,Lennox International Inc,US5261071071
+LIN,candidate_only,1707925,LINDE PLC,Linde PLC,IE000S9YS762
+LLY,candidate_only,59478,ELI LILLY & Co,Eli Lilly & Co,US5324571083
+LMT,candidate_only,936468,LOCKHEED MARTIN CORP,Lockheed Martin Corp,US5398301094
+LNT,candidate_only,352541,ALLIANT ENERGY CORP,Alliant Energy Corp,US0188021085
+LOW,unresolved,60667,LOWES COMPANIES INC,,
+LRCX,candidate_only,707549,LAM RESEARCH CORP,Lam Research Corp,US5128073062
+LULU,candidate_only,1397187,lululemon athletica inc.,Lululemon Athletica Inc,US5500211090
+LUV,candidate_only,92380,SOUTHWEST AIRLINES CO,Southwest Airlines Co,US8447411088
+LVS,candidate_only,1300514,LAS VEGAS SANDS CORP,Las Vegas Sands Corp,US5178341070
+LW,candidate_only,1679273,"Lamb Weston Holdings, Inc.",Lamb Weston Holdings Inc,US5132721045
+LYB,candidate_only,1489393,LyondellBasell Industries N.V.,LyondellBasell Industries NV,NL0009434992
+LYV,candidate_only,1335258,"Live Nation Entertainment, Inc.",Live Nation Entertainment Inc,US5380341090
+MA,candidate_only,1141391,Mastercard Inc,Mastercard Inc,US57636Q1040
+MAA,candidate_only,912595,MID AMERICA APARTMENT COMMUNITIES INC.,Mid-America Apartment Communities Inc,US59522J1034
+MAR,candidate_only,1048286,MARRIOTT INTERNATIONAL INC /MD/,Marriott International Inc/MD,US5719032022
+MAS,unresolved,62996,MASCO CORP /DE/,,
+MCD,candidate_only,63908,MCDONALDS CORP,McDonald's Corp,US5801351017
+MCHP,candidate_only,827054,MICROCHIP TECHNOLOGY INC,Microchip Technology Inc,US5950171042
+MCK,candidate_only,927653,MCKESSON CORP,McKesson Corp,US58155Q1031
+MCO,unresolved,1059556,MOODYS CORP /DE/,,
+MDLZ,candidate_only,1103982,"Mondelez International, Inc.",Mondelez International Inc,US6092071058
+MDT,candidate_only,1613103,Medtronic plc,Medtronic PLC,IE00BTN1Y115
+MET,candidate_only,1099219,METLIFE INC,MetLife Inc,US59156R1086
+META,candidate_only,1326801,"Meta Platforms, Inc.",Meta Platforms Inc,US30303M1027
+MGM,candidate_only,789570,MGM Resorts International,MGM Resorts International,US5529531015
+MKC,unresolved,63754,MCCORMICK & CO INC,,
+MLM,candidate_only,916076,MARTIN MARIETTA MATERIALS INC,Martin Marietta Materials Inc,US5732841060
+MMC,unresolved,,,,
+MMM,candidate_only,66740,3M CO,3M Co,US88579Y1010
+MNST,candidate_only,865752,Monster Beverage Corp,Monster Beverage Corp,US61174X1090
+MO,candidate_only,764180,"ALTRIA GROUP, INC.",Altria Group Inc,US02209S1033
+MOH,candidate_only,1179929,"MOLINA HEALTHCARE, INC.",Molina Healthcare Inc,US60855R1005
+MOS,unresolved,1285785,MOSAIC CO,,
+MPC,candidate_only,1510295,Marathon Petroleum Corp,Marathon Petroleum Corp,US56585A1025
+MPWR,candidate_only,1280452,"MONOLITHIC POWER SYSTEMS, INC.",Monolithic Power Systems Inc,US6098391054
+MRK,candidate_only,310158,"Merck & Co., Inc.",Merck & Co Inc,US58933Y1055
+MRNA,candidate_only,1682852,"Moderna, Inc.",Moderna Inc,US60770K1079
+MS,candidate_only,895421,MORGAN STANLEY,Morgan Stanley,US6174464486
+MSCI,candidate_only,1408198,MSCI Inc.,MSCI Inc,US55354G1004
+MSFT,candidate_only,789019,MICROSOFT CORP,Microsoft Corp,US5949181045
+MSI,candidate_only,68505,"Motorola Solutions, Inc.",Motorola Solutions Inc,US6200763075
+MTB,candidate_only,36270,M&T BANK CORP,M&T Bank Corp,US55261F1049
+MTCH,candidate_only,891103,"Match Group, Inc.",Match Group Inc,US57667L1070
+MTD,candidate_only,1037646,METTLER TOLEDO INTERNATIONAL INC/,Mettler-Toledo International Inc,US5926881054
+MU,candidate_only,723125,MICRON TECHNOLOGY INC,Micron Technology Inc,US5951121038
+NCLH,candidate_only,1513761,Norwegian Cruise Line Holdings Ltd.,Norwegian Cruise Line Holdings Ltd,BMG667211046
+NDAQ,candidate_only,1120193,"NASDAQ, INC.",Nasdaq Inc,US6311031081
+NDSN,candidate_only,72331,NORDSON CORP,Nordson Corp,US6556631025
+NEE,candidate_only,753308,NEXTERA ENERGY INC,NextEra Energy Inc,US65339F1012
+NEM,unresolved,1164727,NEWMONT Corp /DE/,,
+NFLX,candidate_only,1065280,NETFLIX INC,Netflix Inc,US64110L1061
+NI,candidate_only,1111711,NISOURCE INC.,NiSource Inc,US65473P1057
+NKE,candidate_only,320187,"NIKE, Inc.",NIKE Inc,US6541061031
+NOC,unresolved,1133421,NORTHROP GRUMMAN CORP /DE/,,
+NOW,candidate_only,1373715,"ServiceNow, Inc.",ServiceNow Inc,US81762P1021
+NRG,candidate_only,1013871,"NRG ENERGY, INC.",NRG Energy Inc,US6293775085
+NSC,candidate_only,702165,NORFOLK SOUTHERN CORP,Norfolk Southern Corp,US6558441084
+NTAP,candidate_only,1002047,"NetApp, Inc.",NetApp Inc,US64110D1046
+NTRS,candidate_only,73124,NORTHERN TRUST CORP,Northern Trust Corp,US6658591044
+NUE,candidate_only,73309,NUCOR CORP,Nucor Corp,US6703461052
+NVDA,candidate_only,1045810,NVIDIA CORP,NVIDIA Corp,US67066G1040
+NVR,candidate_only,906163,NVR INC,NVR Inc,US62944T1051
+NWS,unresolved,1564708,NEWS CORP,,
+NWSA,unresolved,1564708,NEWS CORP,,
+NXPI,candidate_only,1413447,NXP Semiconductors N.V.,NXP Semiconductors NV,NL0009538784
+O,candidate_only,726728,REALTY INCOME CORP,Realty Income Corp,US7561091049
+ODFL,candidate_only,878927,"OLD DOMINION FREIGHT LINE, INC.",Old Dominion Freight Line Inc,US6795801009
+OKE,unresolved,1039684,ONEOK INC /NEW/,,
+OMC,candidate_only,29989,OMNICOM GROUP INC.,Omnicom Group Inc,US6819191064
+ON,candidate_only,1097864,ON SEMICONDUCTOR CORP,ON Semiconductor Corp,US6821891057
+ORCL,candidate_only,1341439,ORACLE CORP,Oracle Corp,US68389X1054
+ORLY,candidate_only,898173,O REILLY AUTOMOTIVE INC,O'Reilly Automotive Inc,US67103H1077
+OTIS,candidate_only,1781335,Otis Worldwide Corp,Otis Worldwide Corp,US68902V1070
+OXY,unresolved,797468,OCCIDENTAL PETROLEUM CORP /DE/,,
+PANW,candidate_only,1327567,Palo Alto Networks Inc,Palo Alto Networks Inc,US6974351057
+PAYC,candidate_only,1590955,"Paycom Software, Inc.",Paycom Software Inc,US70432V1026
+PAYX,candidate_only,723531,PAYCHEX INC,Paychex Inc,US7043261079
+PCAR,candidate_only,75362,PACCAR INC,PACCAR Inc,US6937181088
+PCG,candidate_only,1004980,PG&E Corp,PG&E Corp,US69331C1080
+PEG,candidate_only,788784,PUBLIC SERVICE ENTERPRISE GROUP INC,Public Service Enterprise Group Inc,US7445731067
+PEP,candidate_only,77476,PEPSICO INC,PepsiCo Inc,US7134481081
+PFE,candidate_only,78003,PFIZER INC,Pfizer Inc,US7170811035
+PFG,candidate_only,1126328,PRINCIPAL FINANCIAL GROUP INC,Principal Financial Group Inc,US74251V1026
+PG,unresolved,80424,PROCTER & GAMBLE Co,,
+PGR,unresolved,80661,PROGRESSIVE CORP/OH/,,
+PH,candidate_only,76334,Parker-Hannifin Corp,Parker-Hannifin Corp,US7010941042
+PHM,unresolved,822416,PULTEGROUP INC/MI/,,
+PKG,candidate_only,75677,PACKAGING CORP OF AMERICA,Packaging Corp of America,US6951561090
+PLD,candidate_only,1045609,"Prologis, Inc.",Prologis Inc,US74340W1036
+PLTR,candidate_only,1321655,Palantir Technologies Inc.,Palantir Technologies Inc,US69608A1088
+PM,candidate_only,1413329,Philip Morris International Inc.,Philip Morris International Inc,US7181721090
+PNC,unresolved,713676,"PNC FINANCIAL SERVICES GROUP, INC.",,
+PNR,candidate_only,77360,PENTAIR plc,Pentair PLC,IE00BLS09M33
+PNW,candidate_only,764622,PINNACLE WEST CAPITAL CORP,Pinnacle West Capital Corp,US7234841010
+PODD,candidate_only,1145197,INSULET CORP,Insulet Corp,US45784P1012
+POOL,candidate_only,945841,POOL CORP,Pool Corp,US73278L1052
+PPG,candidate_only,79879,PPG INDUSTRIES INC,PPG Industries Inc,US6935061076
+PPL,candidate_only,922224,PPL Corp,PPL Corp,US69351T1060
+PRU,candidate_only,1137774,PRUDENTIAL FINANCIAL INC,Prudential Financial Inc,US7443201022
+PSA,candidate_only,1393311,Public Storage,Public Storage,US74460D1090
+PSKY,unresolved,,,,
+PSX,candidate_only,1534701,Phillips 66,Phillips 66,US7185461040
+PTC,candidate_only,857005,PTC INC.,PTC Inc,US69370C1009
+PWR,candidate_only,1050915,"QUANTA SERVICES, INC.",Quanta Services Inc,US74762E1029
+PYPL,candidate_only,1633917,"PayPal Holdings, Inc.",PayPal Holdings Inc,US70450Y1038
+Q,candidate_only,2058873,"Qnity Electronics, Inc.",Qnity Electronics Inc,US74743L1008
+QCOM,unresolved,804328,QUALCOMM INC/DE,,
+RCL,candidate_only,884887,ROYAL CARIBBEAN CRUISES LTD,Royal Caribbean Cruises Ltd,LR0008862868
+REG,candidate_only,910606,REGENCY CENTERS CORP,Regency Centers Corp,US7588491032
+REGN,candidate_only,872589,"REGENERON PHARMACEUTICALS, INC.",Regeneron Pharmaceuticals Inc,US75886F1075
+RF,candidate_only,1281761,REGIONS FINANCIAL CORP,Regions Financial Corp,US7591EP1005
+RJF,candidate_only,720005,RAYMOND JAMES FINANCIAL INC,Raymond James Financial Inc,US7547301090
+RL,candidate_only,1037038,RALPH LAUREN CORP,Ralph Lauren Corp,US7512121010
+RMD,candidate_only,943819,RESMED INC,ResMed Inc,US7611521078
+ROK,candidate_only,1024478,"ROCKWELL AUTOMATION, INC",Rockwell Automation Inc,US7739031091
+ROL,candidate_only,84839,ROLLINS INC,Rollins Inc,US7757111049
+ROP,candidate_only,882835,ROPER TECHNOLOGIES INC,Roper Technologies Inc,US7766961061
+ROST,candidate_only,745732,"ROSS STORES, INC.",Ross Stores Inc,US7782961038
+RSG,candidate_only,1060391,"REPUBLIC SERVICES, INC.",Republic Services Inc,US7607591002
+RTX,candidate_only,101829,RTX Corp,RTX Corp,US75513E1010
+RVTY,candidate_only,31791,"REVVITY, INC.",Revvity Inc,US7140461093
+SBAC,candidate_only,1034054,SBA COMMUNICATIONS CORP,SBA Communications Corp,US78410G1040
+SBUX,candidate_only,829224,STARBUCKS CORP,Starbucks Corp,US8552441094
+SCHW,unresolved,316709,SCHWAB CHARLES CORP,,
+SHW,unresolved,89800,SHERWIN WILLIAMS CO,,
+SJM,unresolved,91419,J M SMUCKER Co,,
+SLB,unresolved,87347,SLB LIMITED/NV,,
+SMCI,candidate_only,1375365,"Super Micro Computer, Inc.",Super Micro Computer Inc,US86800U3023
+SNA,candidate_only,91440,Snap-on Inc,Snap-on Inc,US8330341012
+SNDK,unresolved,2023554,Sandisk Corp,,
+SNPS,candidate_only,883241,SYNOPSYS INC,Synopsys Inc,US8716071076
+SO,unresolved,92122,SOUTHERN CO,,
+SOLV,candidate_only,1964738,Solventum Corp,Solventum Corp,US83444M1018
+SPG,candidate_only,1063761,SIMON PROPERTY GROUP INC.,Simon Property Group Inc,US8288061091
+SPGI,candidate_only,64040,S&P Global Inc.,S&P Global Inc,US78409V1044
+SRE,candidate_only,1032208,SEMPRA,Sempra,US8168511090
+STE,candidate_only,1757898,STERIS plc,STERIS PLC,IE00BFY8C754
+STLD,candidate_only,1022671,STEEL DYNAMICS INC,Steel Dynamics Inc,US8581191009
+STT,candidate_only,93751,STATE STREET CORP,State Street Corp,US8574771031
+STX,candidate_only,1137789,Seagate Technology Holdings plc,Seagate Technology Holdings PLC,IE00BKVD2N49
+STZ,candidate_only,16918,"CONSTELLATION BRANDS, INC.",Constellation Brands Inc,US21036P1084
+SW,candidate_only,2005951,Smurfit Westrock plc,Smurfit WestRock PLC,IE00028FXN24
+SWK,candidate_only,93556,"STANLEY BLACK & DECKER, INC.",Stanley Black & Decker Inc,US8545021011
+SWKS,candidate_only,4127,"SKYWORKS SOLUTIONS, INC.",Skyworks Solutions Inc,US83088M1027
+SYF,candidate_only,1601712,Synchrony Financial,Synchrony Financial,US87165B1035
+SYK,candidate_only,310764,STRYKER CORP,Stryker Corp,US8636671013
+SYY,candidate_only,96021,SYSCO CORP,Sysco Corp,US8718291078
+T,candidate_only,732717,AT&T INC.,AT&T Inc,US00206R1023
+TAP,candidate_only,24545,MOLSON COORS BEVERAGE CO,Molson Coors Beverage Co,US60871R2094
+TDG,candidate_only,1260221,TransDigm Group INC,TransDigm Group Inc,US8936411003
+TDY,candidate_only,1094285,TELEDYNE TECHNOLOGIES INC,Teledyne Technologies Inc,US8793601050
+TECH,unresolved,,,,
+TEL,candidate_only,1385157,TE Connectivity plc,TE Connectivity PLC,IE000IVNQZ81
+TER,candidate_only,97210,"TERADYNE, INC",Teradyne Inc,US8807701029
+TFC,candidate_only,92230,TRUIST FINANCIAL CORP,Truist Financial Corp,US89832Q1094
+TGT,candidate_only,27419,TARGET CORP,Target Corp,US87612E1064
+TJX,unresolved,109198,TJX COMPANIES INC /DE/,,
+TKO,candidate_only,1973266,"TKO Group Holdings, Inc.",TKO Group Holdings Inc,US87256C1018
+TMO,candidate_only,97745,THERMO FISHER SCIENTIFIC INC.,Thermo Fisher Scientific Inc,US8835561023
+TMUS,candidate_only,1283699,"T-Mobile US, Inc.",T-Mobile US Inc,US8725901040
+TPL,candidate_only,1811074,Texas Pacific Land Corp,Texas Pacific Land Corp,US88262P1021
+TPR,candidate_only,1116132,"TAPESTRY, INC.",Tapestry Inc,US8760301072
+TRGP,candidate_only,1389170,Targa Resources Corp.,Targa Resources Corp,US87612G1013
+TRMB,candidate_only,864749,TRIMBLE INC.,Trimble Inc,US8962391004
+TROW,unresolved,1113169,PRICE T ROWE GROUP INC,,
+TRV,unresolved,86312,"TRAVELERS COMPANIES, INC.",,
+TSCO,unresolved,916365,TRACTOR SUPPLY CO /DE/,,
+TSLA,candidate_only,1318605,"Tesla, Inc.",Tesla Inc,US88160R1014
+TSN,candidate_only,100493,"TYSON FOODS, INC.",Tyson Foods Inc,US9024941034
+TT,candidate_only,1466258,Trane Technologies plc,Trane Technologies PLC,IE00BK9ZQ967
+TTD,unresolved,1671933,"Trade Desk, Inc.",,
+TTWO,candidate_only,946581,TAKE TWO INTERACTIVE SOFTWARE INC,Take-Two Interactive Software Inc,US8740541094
+TXN,candidate_only,97476,TEXAS INSTRUMENTS INC,Texas Instruments Inc,US8825081040
+TXT,candidate_only,217346,TEXTRON INC,Textron Inc,US8832031012
+TYL,candidate_only,860731,TYLER TECHNOLOGIES INC,Tyler Technologies Inc,US9022521051
+UAL,candidate_only,100517,"United Airlines Holdings, Inc.",United Airlines Holdings Inc,US9100471096
+UBER,candidate_only,1543151,"Uber Technologies, Inc",Uber Technologies Inc,US90353T1007
+UDR,candidate_only,74208,"UDR, Inc.",UDR Inc,US9026531049
+UHS,candidate_only,352915,UNIVERSAL HEALTH SERVICES INC,Universal Health Services Inc,US9139031002
+ULTA,candidate_only,1403568,"Ulta Beauty, Inc.",Ulta Beauty Inc,US90384S3031
+UNH,candidate_only,731766,UNITEDHEALTH GROUP INC,UnitedHealth Group Inc,US91324P1021
+UNP,candidate_only,100885,UNION PACIFIC CORP,Union Pacific Corp,US9078181081
+UPS,candidate_only,1090727,UNITED PARCEL SERVICE INC,United Parcel Service Inc,US9113121068
+URI,candidate_only,1067701,"UNITED RENTALS, INC.",United Rentals Inc,US9113631090
+USB,unresolved,36104,US BANCORP DE,,
+V,candidate_only,1403161,VISA INC.,Visa Inc,US92826C8394
+VICI,candidate_only,1705696,VICI PROPERTIES INC.,VICI Properties Inc,US9256521090
+VLO,unresolved,1035002,VALERO ENERGY CORP/TX,,
+VLTO,candidate_only,1967680,Veralto Corp,Veralto Corp,US92338C1036
+VMC,candidate_only,1396009,Vulcan Materials CO,Vulcan Materials Co,US9291601097
+VRSK,candidate_only,1442145,"Verisk Analytics, Inc.",Verisk Analytics Inc,US92345Y1064
+VRSN,unresolved,1014473,VERISIGN INC/CA,,
+VRTX,unresolved,875320,VERTEX PHARMACEUTICALS INC / MA,,
+VST,candidate_only,1692819,Vistra Corp.,Vistra Corp,US92840M1027
+VTR,candidate_only,740260,"Ventas, Inc.",Ventas Inc,US92276F1003
+VTRS,candidate_only,1792044,Viatris Inc,Viatris Inc,US92556V1061
+VZ,candidate_only,732712,VERIZON COMMUNICATIONS INC,Verizon Communications Inc,US92343V1044
+WAB,candidate_only,943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,Westinghouse Air Brake Technologies Corp,US9297401088
+WAT,unresolved,1000697,WATERS CORP /DE/,,
+WBD,unresolved,,,,
+WDAY,candidate_only,1327811,"Workday, Inc.",Workday Inc,US98138H1014
+WDC,candidate_only,106040,WESTERN DIGITAL CORP,Western Digital Corp,US9581021055
+WEC,candidate_only,783325,"WEC ENERGY GROUP, INC.",WEC Energy Group Inc,US92939U1060
+WELL,candidate_only,766704,WELLTOWER INC.,Welltower Inc,US95040Q1040
+WFC,unresolved,72971,WELLS FARGO & COMPANY/MN,,
+WM,candidate_only,823768,WASTE MANAGEMENT INC,Waste Management Inc,US94106L1098
+WMB,unresolved,107263,"WILLIAMS COMPANIES, INC.",,
+WMT,candidate_only,104169,Walmart Inc.,Walmart Inc,US9311421039
+WRB,unresolved,11544,BERKLEY W R CORP,,
+WSM,candidate_only,719955,WILLIAMS SONOMA INC,Williams-Sonoma Inc,US9699041011
+WST,candidate_only,105770,WEST PHARMACEUTICAL SERVICES INC,West Pharmaceutical Services Inc,US9553061055
+WTW,candidate_only,1140536,WILLIS TOWERS WATSON PLC,Willis Towers Watson PLC,IE00BDB6Q211
+WY,candidate_only,106535,WEYERHAEUSER CO,Weyerhaeuser Co,US9621661043
+WYNN,candidate_only,1174922,WYNN RESORTS LTD,Wynn Resorts Ltd,US9831341071
+XEL,candidate_only,72903,XCEL ENERGY INC,Xcel Energy Inc,US98389B1008
+XOM,unresolved,2115436,ExxonMobil Holdings Corp,,
+XYL,unresolved,1524472,Xylem Inc.,,
+XYZ,candidate_only,1512673,"Block, Inc.",Block Inc,US8522341036
+YUM,candidate_only,1041061,YUM BRANDS INC,Yum! Brands Inc,US9884981013
+ZBH,candidate_only,1136869,"ZIMMER BIOMET HOLDINGS, INC.",Zimmer Biomet Holdings Inc,US98956P1021
+ZBRA,candidate_only,877212,ZEBRA TECHNOLOGIES CORP,Zebra Technologies Corp,US9892071054
+ZTS,candidate_only,1555280,Zoetis Inc.,Zoetis Inc,US98978V1035

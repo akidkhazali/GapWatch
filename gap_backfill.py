@@ -280,8 +280,9 @@ def provider_day(destination, day, roster, request) -> dict[str, Any]:
         return merged
     symbols = sorted(roster['ranking'])
     p0 = pd.Timestamp(previous, tz='America/New_York')
-    raw = pull('bars', symbols, p0, start, timeframe='1Day', adjustment='raw')
-    adjusted = pull('bars', symbols, p0, start, timeframe='1Day', adjustment='split')
+    prior_end = p0 + pd.DateOffset(days=1) - pd.Timedelta(seconds=1)
+    raw = pull('bars', symbols, p0, prior_end, timeframe='1Day', adjustment='raw')
+    adjusted = pull('bars', symbols, p0, prior_end, timeframe='1Day', adjustment='split')
     pm = pull('bars', symbols, start+pd.Timedelta(hours=4), start+pd.Timedelta(hours=9,minutes=30), timeframe='5Min', adjustment='raw')
     pm_adj = pull('bars', symbols, start+pd.Timedelta(hours=4), start+pd.Timedelta(hours=9,minutes=30), timeframe='5Min', adjustment='split')
     snapshots = []
@@ -307,6 +308,33 @@ def provider_day(destination, day, roster, request) -> dict[str, Any]:
                          quotes=[q.get(s,{}) for s in (symbol,'SPY') for q in snapshots]))
     validate_day(day, rows, roster)
     return dict(rows=rows,sources=proof,provenance='provider-terminal-pages; raw/split ratios cross-checked across common premarket bars')
+
+
+def mapped_provider_request(request, mapping, dated_overrides):
+    """Route session-local requests using exchange-date aliases, retaining roster keys."""
+    from zoneinfo import ZoneInfo
+    from datetime import datetime
+
+    def wrapped(endpoint, params):
+        session = datetime.fromisoformat(params['start']).astimezone(ZoneInfo('America/New_York')).date().isoformat()
+        overrides = dated_overrides.get(session, {})
+        if not set(overrides) <= set(mapping):
+            raise ValueError('Unknown canonical symbol in dated ticker mapping')
+        effective = {**mapping, **overrides}
+        if (any(not isinstance(v, str) or not v or ',' in v for v in effective.values())
+                or len(set(effective.values())) != len(effective) or 'SPY' in effective.values()):
+            raise ValueError('Ambiguous ticker mapping')
+        symbols = params['symbols'].split(',')
+        reverse = {effective.get(s, s): s for s in symbols}
+        if len(reverse) != len(symbols):
+            raise ValueError('Ambiguous requested ticker mapping')
+        for page in request(endpoint, {**params, 'symbols': ','.join(reverse)}):
+            values = page[endpoint] or {}
+            if not set(values) <= set(reverse):
+                raise ValueError('Provider returned an unrequested ticker')
+            yield {**page, endpoint: {reverse[s]: v for s, v in values.items()}}
+
+    return wrapped
 
 
 def historical(root, destination, days, *, evidence_path=None, batch_size=2):
@@ -358,16 +386,8 @@ def _historical(root, destination, days, *, evidence_path=None, batch_size=2):
         validate_day(day,dummy,roster,evidence=item['evidence'])
         partition = 'protected-final' if day >= '2026-09-01' else 'development-fit'
         mapping = item['evidence']['ticker_mapping']
-        reverse = {v:k for k,v in mapping.items()}
-        if len(reverse)!=len(mapping) or 'SPY' in reverse:
-            raise ValueError('Ambiguous ticker mapping')
-        def mapped_request(endpoint, params):
-            params = dict(params)
-            params['symbols'] = ','.join(mapping.get(s,s) for s in params['symbols'].split(','))
-            for page in request(endpoint, params):
-                page = dict(page)
-                page[endpoint] = {reverse.get(s,s):v for s,v in (page[endpoint] or {}).items()}
-                yield page
+        mapped_request = mapped_provider_request(
+            request, mapping, item['evidence'].get('ticker_mapping_by_session', {}))
         result = provider_day(destination/partition,day,roster,mapped_request)
         result['path'] = f'{partition}/{day}.json'
         roster_path = destination/f'liquid100-{week}.json'

@@ -1,0 +1,145 @@
+6. SOLUTION TWO — STUDY INFORMATION ABSORPTION INSTEAD OF JUST PREDICTION
+
+Personally, I think this is the most intellectually interesting direction for GapWatch.
+
+Your current research question:
+
+    Does overnight news improve short-term
+    stock return predictions?
+
+My proposed broader research question:
+
+    How quickly, accurately and completely do
+    financial markets incorporate new corporate
+    information into asset prices?
+
+This opens the door to considerably deeper financial research.
+
+For example:
+
+    Do markets react differently to positive
+    and negative earnings surprises?
+
+    Are guidance reductions incorporated more
+    slowly than guidance increases?
+
+    Do smaller companies exhibit slower
+    information absorption?
+
+    Does analyst coverage influence how quickly
+    information is reflected in prices?
+
+    Are complex corporate disclosures incorporated
+    more slowly than straightforward announcements?
+
+    Does market volatility affect the speed
+    of price discovery?
+
+    Are initial market reactions consistent
+    with changes in fundamental valuation?
+
+Now you're investigating concepts such as:
+
+- Market efficiency.
+- Price discovery.
+- Behavioural finance.
+- Information asymmetry.
+- Post-earnings announcement drift.
+- Investor underreaction and overreaction.
+- Market microstructure.
+- Fundamental mispricing hypotheses.
+
+This would make GapWatch considerably more interesting as a quantitative finance research project.
+
+You could produce a research paper titled:
+
+    The Speed of Information Incorporation
+    in Equity Markets
+
+    A Multi-Horizon Empirical Study of Corporate
+    Disclosures, Price Discovery and Fundamental
+    Repricing in US Equities
+
+I would find that considerably more compelling as a research title than:
+
+    Predicting US Stock Movements Using AI.
+
+8. SOLUTION FOUR — DISTINGUISH MARKET IMPACT FROM FUNDAMENTAL IMPACT
+
+If I could introduce one signature feature that makes GapWatch memorable, it would be this.
+
+I would call it the Market–Fundamental Divergence Monitor.
+
+The idea is to independently evaluate two things:
+
+    A. How significantly did the market react?
+
+    B. How significantly did the underlying
+       investment fundamentals change?
+
+This creates four broad scenarios.
+
+                           FUNDAMENTAL IMPACT
+                         Low               High
+                  ┌─────────────────┬─────────────────┐
+                  │                 │                 │
+             High │ Possible        │ Significant     │
+                  │ overreaction    │ repricing       │
+    MARKET        │                 │                 │
+    REACTION      ├─────────────────┼─────────────────┤
+                  │                 │                 │
+             Low  │ Potentially     │ Possible        │
+                  │ immaterial      │ underreaction   │
+                  │                 │                 │
+                  └─────────────────┴─────────────────┘
+
+Consider three hypothetical examples.
+
+CASE A — Large market reaction, limited fundamental impact
+
+    Share price reaction:          -15%
+    Estimated valuation revision:   -3%
+
+    GapWatch assessment:
+    Investigate whether the market reaction
+    exceeds the estimated fundamental impact.
+
+CASE B — Limited market reaction, significant fundamental impact
+
+    Share price reaction:           -2%
+    Estimated valuation revision:  -12%
+
+    GapWatch assessment:
+    Review whether the market has incorporated
+    deteriorating business fundamentals.
+
+CASE C — Market reaction consistent with fundamental revision
+
+    Share price reaction:          -10%
+    Estimated valuation revision:  -11%
+
+    GapWatch assessment:
+    The price movement appears broadly consistent
+    with the revised valuation assumptions.
+
+These would be research flags, not automatic trading signals.
+
+Your valuation could be wrong. The market could be responding to information your system hasn't captured. Changes in discount rates, risk premiums and future uncertainty could also explain the difference.
+
+A strong implementation would account for valuation uncertainty and withhold conclusions when the valuation range is too wide.
+
+What I particularly like about this feature is that it connects everything you're trying to learn:
+
+    Financial modelling
+            +
+    Machine learning
+            +
+    Quantitative research
+            +
+    Behavioural finance
+            +
+    Software engineering
+            +
+    Investment decision-making
+
+This could become GapWatch's defining research feature.

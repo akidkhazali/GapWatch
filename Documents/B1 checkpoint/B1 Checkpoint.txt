@@ -1,0 +1,129 @@
+B1: Evidence Verification
+
+The objective is to make GapWatch capable of identifying and explaining a real change in a company's financial outlook, supported by original evidence.
+
+I've broken this into five smaller development steps.
+
+B1.1 — Audit and reuse our existing guidance engine
+
+We already have these files:
+
+    gap_edgar.py
+    gap_guidance.py
+    gap_news_mvp.py
+    gap_news_development.py
+    tests/test_gap_guidance.py
+    tests/test_guidance_exhibit.py
+    spikes/001-guidance-html/
+
+The existing guidance engine contains Walmart and General Motors EPS extraction functionality.
+
+However, there is an important distinction:
+
+    Existing implementation: EPS guidance
+    New B1 requirement:      Full-year revenue guidance
+
+We need to extend the existing engine rather than assume the current parser already satisfies B1.
+
+B1.2 — Select our first real company case study
+
+I recommend investigating Walmart first, followed by General Motors.
+
+We already have experience with their financial disclosures, which should reduce unnecessary development work.
+
+The selected company must have:
+
+    □ Two comparable financial releases.
+    □ A revised full-year revenue outlook.
+    □ An announcement outside regular trading hours.
+    □ Accessible original financial documents.
+    □ Sufficient historical financial information.
+    □ A defensible pre-announcement valuation model.
+
+If neither company satisfies these requirements, we select another company.
+
+We should choose based on evidence availability, not how dramatically its stock moved.
+
+B1.3 — Build the revenue guidance comparison engine
+
+GapWatch should eventually produce something like this:
+
+    COMPANY GUIDANCE COMPARISON
+    ──────────────────────────────────
+    Company:           Example Corp
+    Fiscal year:       FY2026
+    Metric:            Revenue growth
+
+    Previous guidance: 4.0% – 6.0%
+    Updated guidance:  2.0% – 4.0%
+
+    Previous midpoint: 5.0%
+    Updated midpoint:  3.0%
+
+    Revision:          -2.0 percentage points
+    Classification:    Guidance cut
+
+    Evidence status:   Verified
+    Previous source:   Original disclosure
+    Current source:    Original disclosure
+    ──────────────────────────────────
+
+    Illustrative example only.
+
+The engine should calculate the numerical changes deterministically in Python.
+
+It should also recognise:
+
+    • Guidance raised
+    • Guidance lowered
+    • Guidance maintained
+    • Guidance narrowed
+    • Guidance widened
+    • Guidance withdrawn
+    • Insufficient evidence
+    • Incomparable guidance
+
+The last two are particularly important. GapWatch must know when it cannot confidently reach a conclusion.
+
+B1.4 — Build the evidence card
+
+This will become the first meaningful product feature under the new architecture.
+
+The evidence card should contain:
+
+    Company information
+    Announcement timestamp
+    Fiscal period
+    Previous guidance
+    Updated guidance
+    Calculated revision
+    Exact original quotations
+    SEC filing links
+    Verification status
+    Reason for withholding a conclusion
+    Information availability timestamp
+
+This is what the investor will actually interact with.
+
+We do not need to redesign the entire dashboard yet. A simple, reproducible evidence report is sufficient for B1.
+
+B1.5 — Test failure cases
+
+We should reuse the previous Flowserve extraction failure as a regression test.
+
+For example:
+
+    Document contains financial guidance.
+                    │
+                    ▼
+         Parser cannot interpret it.
+                    │
+                    ▼
+             Correct output:
+                 UNKNOWN
+
+Not:
+
+             GUIDANCE UNCHANGED
+
+This distinction is crucial because an investment research system that confidently presents incorrect information is much more dangerous than one that acknowledges incomplete evidence.

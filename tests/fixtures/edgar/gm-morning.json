@@ -1,0 +1,9 @@
+{
+  "cik": "1467858",
+  "start": "2024-10-21T16:00:00-04:00",
+  "cutoff": "2024-10-22T09:30:00-04:00",
+  "documents": [
+    {"accepted_at": "2024-07-23T07:13:18-04:00", "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000100/gmq22024pressreleaseandfin.htm", "path": "gm-q2.extract.md"},
+    {"accepted_at": "2024-10-22T07:26:32-04:00", "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000115/gmq32024pressreleaseandfin.htm", "path": "gm-q3.extract.md"}
+  ]
+}

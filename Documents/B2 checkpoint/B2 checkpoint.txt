@@ -1,0 +1,5 @@
+B2.1  Market infrastructure audit and event timeline
+B2.2  Historical price and benchmark retrieval
+B2.3  Benchmark-adjusted return calculations
+B2.4  Information absorption visualisation
+B2.5  Data integrity and failure-case testing

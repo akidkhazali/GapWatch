@@ -1,0 +1,19 @@
+    GapWatch/
+    │
+    ├── Documents/          Original documents and checkpoints
+    ├── md files/           Roadmaps, guidelines and progress logs
+    ├── reports/            Generated HTML and CSV reports
+    ├── research/
+    │   ├── phase-1/        Earlier quantitative research
+    │   └── ideas/          Brainstorming and experimental ideas
+    ├── spikes/             Experimental prototypes
+    ├── src/                Python source code
+    │   └── tests/          Automated tests and fixtures
+    ├── tools/              Markdown conversion utilities
+    ├── walmart/
+    │   └── model/          B3 financial models and frozen archive
+    │
+    ├── README.md           Project navigation guide
+    ├── README-B4.md        Current replay instructions
+    ├── Run GapWatch.cmd    Application launcher
+    └── .gitignore

@@ -1,0 +1,112 @@
+Proposed:
+
+    Earnings announcement
+             │
+             ▼
+    ┌─────────────────────────────┐
+    │   Chief Investment Agent    │
+    └──────────────┬──────────────┘
+                   │
+       ┌───────────┼───────────┐
+       ▼           ▼           ▼
+    Fundamental  Market      Economic
+    Research     Research    Research
+    Swarm        Swarm       Swarm
+       │           │           │
+       └───────────┼───────────┘
+                   ▼
+          Investment Committee
+                   │
+          ┌────────┴────────┐
+          ▼                 ▼
+       Bull Case         Bear Case
+          │                 │
+          └────────┬────────┘
+                   ▼
+           Independent Auditor
+                   │
+                   ▼
+          GapWatch Final Brief
+
+SWARM A — Fundamental Research
+
+    Agent 01   Financial Statement Analyst
+               Examines revenue, profits and cash flow.
+
+    Agent 02   Valuation Analyst
+               Evaluates DCF and valuation assumptions.
+
+    Agent 03   Accounting Analyst
+               Identifies unusual accounting adjustments
+               and potentially misleading earnings.
+
+    Agent 04   Business Model Analyst
+               Determines how the company actually
+               makes money and whether growth is sustainable.
+
+SWARM B — Market Expectations
+
+    Agent 05   Consensus Analyst
+               Investigates what analysts expected
+               before the announcement.
+
+    Agent 06   Market Sentiment Analyst
+               Examines investor sentiment and narratives.
+
+    Agent 07   Expectations Analyst
+               Investigates what performance may already
+               be reflected in the share price.
+
+    Agent 08   Historical Reaction Analyst
+               Studies similar previous announcements
+               and market reactions.
+
+SWARM C — External Factors
+
+    Agent 09   Macroeconomic Analyst
+               Investigates interest rates, inflation
+               and economic conditions.
+
+    Agent 10   Industry Analyst
+               Examines competitors and industry trends.
+
+    Agent 11   News Intelligence Analyst
+               Searches for simultaneous announcements
+               that might explain the price movement.
+
+    Agent 12   Management Analyst
+               Examines earnings calls, management
+               credibility and previous promises.
+
+SWARM D — Investment Committee
+
+    Agent 13   Bull Analyst
+               Builds the strongest evidence-based
+               argument supporting the valuation upgrade.
+
+    Agent 14   Bear Analyst
+               Builds the strongest evidence-based
+               argument against it.
+
+    Agent 15   Red Team Auditor
+               Challenges assumptions, checks citations
+               and identifies unsupported claims.
+
+    Agent 16   Chief Investment Agent
+               Synthesises the research into a final
+               investment brief, preserving disagreements.
+
+We need safeguards.
+
+    Problem                   Solution
+    ──────────────────────────────────────────────────
+    AI hallucinations         Mandatory source citations
+    Groupthink                Independent first-round research
+    Confirmation bias         Bull and bear challenges
+    Incorrect mathematics     Deterministic Python calculations
+    Hindsight bias            Time-restricted research access
+    Missing information       Mandatory abstention
+    Duplicate evidence        Source deduplication
+    Excessive API costs       Dynamic agent activation
+    Shared model biases       Different AI models where useful
+    Unsupported conclusions   Independent evidence audit

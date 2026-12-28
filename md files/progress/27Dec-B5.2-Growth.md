@@ -1,0 +1,3 @@
+Offline Python supplement only: fresh/growth.py and check_growth.py. Known Williams-Sonoma FY24 excerpt; annual growth not comps. No actual pair or AI rerun. No prices. Next verify a matched prior release.
+(2024, 'reported growth %', Decimal('-4.0'), Decimal('-1.5'), '51', '•In fiscal 2024, we now expect annual net revenue growth in the range of -4.0% to -1.5% with comps in the range of -5.5% to -3.0% in fiscal 2024.')
+controls passed; synthetic delta -0.75 pp

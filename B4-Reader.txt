@@ -1,0 +1,39 @@
+GapWatch | Walmart replay | Independent reader exercise
+Date: __________  Initials: ______  Time taken: ______
+
+Use the authorised Windows PC. Work without coaching or the README.
+Record answers separately. If blocked, note the step and any help needed.
+Keep private files on this computer. Share only observations with the owner.
+
+1. Launch the replay
+In File Explorer, open the GapWatch folder containing this sheet. Type cmd
+in the address bar and press Enter. Paste each command on its own line.
+
+"%LOCALAPPDATA%\GapWatch\export-venv\Scripts\python.exe" src\b4_view.py
+start "" "%LOCALAPPDATA%\GapWatch\WMT-Replay.html"
+
+2. Compare the two views
+Select 10:00 ET, then 16:00 ET. Record WMT minus SPY at each time, with
+units. What changed? Check both figures in the same Command Prompt:
+
+"%LOCALAPPDATA%\GapWatch\export-venv\Scripts\python.exe" src\wmt_b4.py morning
+"%LOCALAPPDATA%\GapWatch\export-venv\Scripts\python.exe" src\wmt_b4.py close
+
+3. Check the evidence
+Expand Evidence and calculation. Open wmt-q2.extract.md and wmt-q3.extract.md
+in src\tests\fixtures\edgar using Notepad. Record each constant-currency net
+sales guidance range and line number. Calculate both midpoints and the change.
+Does your calculation agree with the replay?
+
+4. Brief a Walmart shareholder in your own words
+What business driver matters here? Which assumption changes the model result
+most, and why? What can you conclude from the price move? What conclusions,
+if any, does GapWatch withhold, and why?
+
+5. Test a missing input
+Copy the entire command below as one line. It removes the current sales range
+from an in-memory copy only. Record both outputs and explain the difference.
+
+"%LOCALAPPDATA%\GapWatch\export-venv\Scripts\python.exe" -B -c "import sys; sys.path[:0]=['src','src/tests']; from test_sales_guidance import OLD,NEW,OPEN,g; compare=lambda doc:g.compare_walmart_sales(OLD,doc,OPEN); r=compare(NEW); print(r['change'],r['revision_pp'],'pp'); missing=(NEW[0].replace(__import__('re').search(r'Increase [\d.]+. to [\d.]+.',NEW[0].splitlines()[3])[0],''),*NEW[1:]); print(compare(missing))"
+
+Finish: note any confusing steps, discrepancies or assistance required.

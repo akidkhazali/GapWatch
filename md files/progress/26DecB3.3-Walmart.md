@@ -1,0 +1,3 @@
+# Retrospective August prior | B3.3
+WMT B3.3.xlsx via wmt_b33.py. Rounded FY24 adjusted base; remove H1 adjusted CC and insert actual H1 reported EBIT. Repeat Q2 FX drag twice; assume no further exceptional items. Revenue snapshot requires rebuild if B3.2 changes. Not frozen. Next: B3.4 FCFF; independent Excel recalculation pending.
+Source: https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/earningsreleasefy25q2.htm

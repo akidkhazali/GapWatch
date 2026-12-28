@@ -48,7 +48,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('ups', type=Path, help='Saved UPS investor relations release HTML')
     args = ap.parse_args()
-    fixture = Path(__file__).resolve().parents[2] / 'tests/fixtures/edgar/fls-q2.extract.md'
+    fixture = Path(__file__).resolve().parents[2] / 'src' / 'tests/fixtures/edgar/fls-q2.extract.md'
     # Reconstruct a small HTML table from the SEC text extract, not raw EDGAR HTML.
     rows = [line.strip().split('|')[1:-1] for line in fixture.read_text(encoding='utf-8').splitlines()]
     # Keep the blank metric heading as the first cell.

@@ -1,0 +1,4 @@
+# B4 reader check — awaiting independent reader
+Local preflight only. README commands regenerated HTML and reproduced +3.7680 pp morning and +2.6316 pp close. Browser clicks matched both, and Evidence and calculation opened. Both local net sales rows located at line 4. Failure example: raised 0.70 pp then unknown. Both guard tests passed. No independent reader or clean install tested.
+
+Reader record (complete after walkthrough): date / reader initials / observed spreads / source ranges / persistence explanation / withholding reasons / extraction result / assistance needed. Keep B4 open until reviewed.

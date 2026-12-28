@@ -1,0 +1,2 @@
+B4.3.5 | WMT replay. gap_committee.py --live --revision (six billable calls; legacy --live uses preview instead). Reviewed extracts, not live retrieval. 89 tests passed. 6.93 s, 5112 tokens. All six exact packet citations. Auditor challenged demand inference but omitted requested question. Consensus unknown. Fixed WITHHELD. Next B4.4 fundamental research.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-20261226T093204242089Z.json

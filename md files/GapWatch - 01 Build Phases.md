@@ -40,7 +40,7 @@ Join B2 and B3 by event ID after freeze. For C0-to-D1 adjusted response M, repor
 
 ## B5 · Test the pattern across events
 
-After B4, register a protocol on separately authorised data before inspecting outcomes. Freeze universe, period, minimum sample, classifications, exclusions, confounders and overlap rule. Keep the first overlapping issuer event and tag later news.
+Independently of B4 sign-off, register a protocol on separately authorised data before inspecting outcomes. Freeze universe, period, minimum sample, classifications, exclusions, confounders and overlap rule. Keep the first overlapping issuer event and tag later news.
 
 - [ ] Compare mean D1-to-D5 adjusted returns for raises minus cuts. Report uncertainty accounting for repeated issuers and shared dates. Treat D20 and alternate benchmarks as secondary. Publish selection counts, coverage by horizon and null results. If sparse, report cases only.
 

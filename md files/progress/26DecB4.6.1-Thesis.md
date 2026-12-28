@@ -1,0 +1,2 @@
+B4.6.1 structured openings: gap_thesis461.py --live (two calls per run). 113 tests passed. Three Venice pairs on pinned B4.5.5 snapshot. First two bear falsifiers reversed; final role-specific prompts supply opposite peer tests. Both quotes exact. Bear seasonal rival still supports temporary demand; semantic review open before B4.6.2. WITHHELD.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-opening-20261226T101742218241Z.json

@@ -1,0 +1,2 @@
+WMT pilot: gap_committee.py --live --fundamental (six billable calls). Reviewed SEC extracts, not live retrieval. 100 tests passed. 8.32 s, 7875 tokens, six exact packet citations. Cash conversion conflict identified. Auditor challenged demand and asked a question. Bull omitted positive case; bear inferred liquidity management from flat ratio without support. Human review required, WITHHELD. Next B4.5 industry and external research.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-20261226T094735500172Z.json

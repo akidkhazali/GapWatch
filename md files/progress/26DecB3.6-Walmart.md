@@ -1,0 +1,3 @@
+B3.6 | Retrospective guidance-only change
+WMT B3.6.xlsx via wmt_b36.py. Midpoint sales and adjusted EBIT guidance only. Fixed B3.5 prior, 74-day stub, FY26–30 uplift weights zero / 80,60,40,20,0% / 100%, FY30 retention continues. Excel and Python matched within $1e-6 and 1e-9 fractional revision. Identity test passed. L +0.0226%, base +0.2302%, U +2.2487%. No price access. B3.7 pending: upstream checks, review assumptions, record version, reviewer and freeze before returns.
+https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/earningsreleasefy25q3.htm

@@ -1,0 +1,4 @@
+B4.6.1q.4 Unblinded manual scoring original order, no critical errors identified. 3 requests 6642 tokens. {'NVDA': [2, 2, 2, 2, 2, 2], 'SBUX': [2, 2, 1, 2, 2, 2], 'F': [2, 2, 2, 2, 2, 2]} NVDA workload use vs early capacity. SBUX service bottleneck speculative. Ford net orders vs backlog; segment EBIT not matched marginal returns. All value creation unresolved. Selected issuer excerpts only. q.5 pending. FROZEN/WITHHELD. C:/Users/akid2/AppData/Local/GapWatch/committee/461q4/
+https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025
+https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q2-Fiscal-2024-Results
+https://sec.gov/Archives/edgar/data/0000037996/000003799624000074/exhibit99toapril242024fo.htm

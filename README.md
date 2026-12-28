@@ -1,3 +1,17 @@
+# GapWatch | Project guide
+
+Start with [B4 Walmart replay](README-B4.md) and the [master roadmap](md%20files/GapWatch%20-%20Master%20Roadmap.md). Run the replay from this folder.
+
+- `src/`: Python modules, tests and fixtures. For older commands naming a bare Python file, change into src first.
+- `walmart/model/`: B3 workbooks, builders and frozen B3.7 archive. Do not regenerate for replay.
+- `reports/`: saved HTML and CSV outputs.
+- `md files/`: plans, progress logs and reviews. `Documents/`: original documents and checkpoints.
+- `research/`: Phase 1 studies and brainstorming. `spikes/`: parser experiments.
+- `tools/`: Markdown converter and launcher.
+- `Run GapWatch.cmd`: SEC browser, separate from B4.
+
+---
+
 # GapWatch
 
 GapWatch is a premarket research prototype for U.S. stocks. The local web app finds recent SEC 8-K filings by ticker and links to the original documents. Phase 1 asks whether filings add predictive value beyond price and volume for the move from just before the regular open to 10:00 a.m. Eastern Time (ET). **No prediction models have been trained.**
@@ -37,7 +51,7 @@ AAPL, MSFT, NVDA and XLK across January 29–31, 2025 (12 expected pairs).
 
 Requires Python 3.11+. If Python cannot find America/New_York, run `py -3 -m pip install tzdata`.
 
-- `py -3 -m unittest discover -s tests -v`
+- `cd src` first for the following Python commands. Then run `py -3 -m unittest discover -s tests -v`
 - Set `SEC_USER_AGENT` to `GapWatch your-contact-email`, then run:
   `py -3 -m gapwatch filings 320193 --start 2025-01-30T16:00:00-05:00 --cutoff 2025-01-31T09:00:00-05:00`
 - Set `APCA_API_KEY_ID` and `APCA_API_SECRET_KEY` locally (never put them in source or chat), then run:

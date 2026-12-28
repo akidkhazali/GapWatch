@@ -1,0 +1,6 @@
+B4.6.1q.3 regression — executed, not cleared. Private evidence %LOCALAPPDATA%/GapWatch/committee/461q3. Four requests, no retries, 13562 tokens, cost unknown. 9 senior tests passed. Original three manifest hashes verified. Unblinded development grades in original order; minimum 10/12, no critical errors identified in accepted briefs.
+AAPL 221222 -> 222222 (12): volume vs price/mix rather than seasonal rival.
+MSFT 221121 -> 222222 (12): fixed-weight billable consumption vs pricing/mix over four comparable quarters. Cash less additions 19257 vs 20666 USD m, down 1409, not proof of poor returns.
+NKE 222222 -> 222222 (12): consolidated consumer units and physical offsets vs digital losses.
+Growth supported AAPL/MSFT, contradicted NKE; persistence, incremental profitability and value creation unresolved for all three. Structural checks admit irrelevant valid IDs, paraphrased same-direction outcomes and spelled numbers. Semantic review required.
+WMT ungraded: same archived evidence but revenue not transaction task. Offline reproduced Citation: nested paths exist but not top-level IDs. Align IDs and target before retest. Preserve failed run. No unseen testing. FROZEN/WITHHELD.

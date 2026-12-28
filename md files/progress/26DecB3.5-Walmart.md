@@ -1,0 +1,2 @@
+B3.5 | Retrospective 18 Nov 2024 prior, not frozen
+WMT B3.5.xlsx via wmt_b35.py. B3.4 row 11 snapshot; 74/366 uniform stub ignores holiday timing. Assumed 8% nominal hurdle (not estimated WACC), 4% FCFF growth then 2.5% perpetual. July claims and H1 shares fixed. Excel full rebuild matched Python per share within $0.000001 across all cases. 9% stress lowered base to $19.52. No returns accessed. Review rate and seasonality; B3.6 pair temporary/base/persistent revisions. Upstream reconciliation and formal freeze pending.

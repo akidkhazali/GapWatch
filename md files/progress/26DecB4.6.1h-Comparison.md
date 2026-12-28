@@ -1,0 +1,3 @@
+WMT eight-claim replay, 131 tests passed. A single 6/8, B bull 7/8 bear 6/8, C shared B drafts + cached specialist reviews + auditor 6/8. All kept the reversed comparison with high confidence; only bull kept correct spread. No evidence of added benefit. One final run, not full pipeline. First auditor malformed. Times, tokens, estimated uncached USD ($0.15/$0.60 per million, https://api.venice.ai/api/v1/models?type=text): [('A', 2.82, 366, 0.000111), ('B', 3.25, 937, 0.000253), ('C', 6.43, 2130, 0.00049)]. No valuation or verdict. Require numeric checks before B4.6.2.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-compare-20261226T110206668754Z.json
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-compare-20261226T110310119205Z.json

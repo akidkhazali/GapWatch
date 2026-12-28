@@ -1,0 +1,3 @@
+B4.6.1c: gap_specialists461b.py --live --finance (two calls). 119 tests passed. Pinned Walmart only. Initial unsupported seasonal attribution blocked. Guided replay: neither price gap nor differential seasonality established; exact quotes, manual review. Policy requires INSUFFICIENT labels, not autonomous reasoning proof. No matched data obtained. WITHHELD. Next B4.6.1d.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-specialists-20261226T103911686669Z.json
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-specialists-20261226T104004324733Z.json

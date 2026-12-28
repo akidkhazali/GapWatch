@@ -1,0 +1,4 @@
+B4.2 | Permanent research committee pilot
+From project root in Command Prompt, with VENICE_API_KEY supplied securely in environment:
+"%LOCALAPPDATA%\GapWatch\export-venv\Scripts\python.exe" -B gap_committee.py --live
+Up to six billable Venice calls. Optional GAPWATCH_MODEL override. Reads embedded normalized public Walmart passages, not prices or credentials in prompts. Three parallel analysts, two opposing analysts, then auditor. Local JSON under %LOCALAPPDATA%\GapWatch\committee. Same underlying model, no independent retrieval. Literal quote checks do not establish entailment. WITHHELD is fixed, not a vote. Failure stops subsequent rounds. Live run WMT-20261226T084940706297Z.json. Next B4.3: dated annual expectations, source intake and basis matching; preserve frozen v1.

@@ -1,0 +1,2 @@
+B3.4 | Retrospective August FY25 FCFF
+WMT B3.4.xlsx via wmt_b34.py. B3.1 historical inputs, B3.2 sales and revenue, B3.3 EBIT. H1 tax proxy, FY24 D&A and trade working capital intensity, other balances flat. Capex midpoint 3.25% of sales; sensitivity in rows 12–13. Python checked saved results, Excel recalc pending. No outcomes accessed. B3.5: estimate only post-valuation-date remaining FY25 cash flows, then future years, before discounting. Not frozen.

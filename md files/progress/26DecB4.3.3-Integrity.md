@@ -1,0 +1,2 @@
+WMT pre-model gate in gap_vintage.py and gap_analyst.py. Offline replay only. 84 tests passed. Reviewed archive registry empty; no admissible text. Verify archived publication, last revision, capture before cutoff and exact digest before admitting a source. No automatic archive verification. WITHHELD.
+C:\Users\akid2\AppData\Local\GapWatch\discovery\audit-1f031063dcfb469197f53d6bdf3866dd.json Counter({'late': 5, 'unverified vintage': 4, 'unknown timestamp or provenance': 1}) {}

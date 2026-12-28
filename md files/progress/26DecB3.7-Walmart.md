@@ -1,0 +1,3 @@
+B3.7 | WMT-B3.7-v1 | 2026-12-26 07:59:10 UTC
+freeze_b37.zip SHA256 dce34ee704a14ec373f049b3c4991025cd8ac7a8ce94ec76ab05f83d52b3a28e
+AI self-review only. Excel full rebuild vs Python 23 comparisons passed plus identity, growth and equity guards. Manifest revisions in percent. Guidance-only retrospective pilot; no prices accessed. B4 must validate event mapping WMT-2024-11-19 and withhold publication pending mixed news and assumptions review. Do not overwrite v1.

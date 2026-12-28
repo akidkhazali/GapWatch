@@ -1,0 +1,3 @@
+B4.6.1e gap_review461e.py --live. 123 tests passed. First pair blocked (nested, invented observations). Second: two exact quotes, insufficient attribution. Both counterexamples weaken rather than disprove. Manual review required: comparison omitted joint controls. Compare matched 13-week YoY transactions by event exposure within membership strata and vice versa. No subgroup data tested. WITHHELD. Next B4.6.1f.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-review-20261226T104754043984Z.json
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-review-20261226T104855316003Z.json

@@ -1,0 +1,4 @@
+B4.6.1f gap_confidence461f.py --live. 126 tests passed. First blocked, second wrong upgrade metric; final exact citation, medium reported observation (no explanation), low both causes. Manual review. Pinned replay only; no direct evidence or executed subgroup tests. Higher ceilings tested offline only. Earlier opening cap unchanged. WITHHELD. Next B4.6.1g.
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-confidence-20261226T105134127897Z.json
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-confidence-20261226T105224111136Z.json
+C:\Users\akid2\AppData\Local\GapWatch\committee\WMT-confidence-20261226T105324160942Z.json

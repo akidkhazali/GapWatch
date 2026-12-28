@@ -1,0 +1,3 @@
+B5.1 registration check — 2026-12-27T02:16:04+08:00
+Pending, not registered. Candidate 27Dec-B5.1-Protocol-v0.2.md SHA-256 120cfb3de2c56b7301a9c70fab2eeade1c920c056da55f14cd93c1601a44b242.
+Five-year scope confirmed. B4 independent walkthrough and formal review outstanding. Confirm permitted historical listing source, prior exposure exclusions and resource limits before registration. Eight hours divided by 500 preferred qualifying revisions gives 57.6 seconds each even before exclusions, validation or analysis. This is an upper bound, not measured throughput. No events collected or outcomes opened. Reserve 2025.

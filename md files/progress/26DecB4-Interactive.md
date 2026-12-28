@@ -1,0 +1,2 @@
+Private replay: "%LOCALAPPDATA%\GapWatch\export-venv\Scripts\python.exe" b4_view.py
+Open %LOCALAPPDATA%\GapWatch\WMT-Replay.html. Requires the B2 snapshot, frozen archive and local WMT/SPY -b4-actions.json files. Alpaca /v1/corporate-actions queried separately for both tickers 2024-11-18 through 2024-11-19: both empty, pagination complete. Chrome morning and close verified. Withhold: no contemporaneous readiness record, mixed earnings news, assumed discount rate. No public release.

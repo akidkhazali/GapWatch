@@ -1,0 +1,4 @@
+B4.6.1j gap_expand461j.py --live. Synthetic retention only; not real issuer validation or free-form reasoning. FROZEN / WITHHELD.
+Initial run C:\Users\akid2\AppData\Local\GapWatch\committee\expanded-20261226T111324250300Z.json: auditor echoed drafts on all cases. Final run C:\Users\akid2\AppData\Local\GapWatch\committee\expanded-20261226T111434992501Z.json: auditor sees decisions only; append to saved system prompt: Return exactly quote, decisions, rationale. Never echo claims or opinions.
+Valid packets, numeric raw/12, corrected/12, analytical/12, tokens: {'single analyst': [3, 9, 10, 12, 1029], 'bull analyst': [3, 9, 10, 12, 1043], 'bear analyst': [3, 9, 10, 12, 1040], 'specialist auditor': [3, 9, 10, 12, 1258]}
+Remaining errors: Counter({'Revenue growth led operating income growth by 15 percentage points.': 4, 'Free cash flow grew 100%.': 4}). No demonstrated committee edge. Next validate on unseen filings before debate.

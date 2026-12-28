@@ -31,11 +31,11 @@ The R labels index existing work. Preserve historical filenames and results. The
 | R6 Senior analyst | B4.6.1 | Supervised drafts only; single-analyst benchmark. |
 | R7 Mega Swarm | B4.6.2 and proposed extensions | Parked. Walmart full cooperation used 38,913 versus 8,599 tokens without clear net benefit. Selective routing and further swarms are optional. |
 
-28 Dec: B5.2 feasibility stop after four reviewed pairs, zero admitted. No scaling or outcomes. Return to B4 human review; see progress/28Dec-B5.2-Feasibility-Decision.md.
+28 Dec: B5.2 feasibility stop after four reviewed pairs, zero admitted. No scaling or outcomes. Return to B4 human review; see review/28Dec-B5.2-Feasibility-Decision.md.
 
 ## Stop and spending rules
 
 - Before work, record the holder question, deliverable, pass/fail test, time limit and total approved spend. Default to saved evidence and zero new paid calls. No paid run without explicit approval covering all roles, synthesis and retries.
 - Stop at the first of: acceptance met, time or spending limit reached, or missing evidence preventing a conclusion. Record the result or blocker. No automatic retries, budget increases or new sub-milestones.
 - A research idea must address a named product gap. Compare against the simplest working baseline on identical evidence. Adopt only if the benefit to accuracy, usefulness or cost justifies the trade-off. Otherwise park it and return to the product.
-- Update this roadmap at each decision; keep detailed experiments in `progress/`. These are planning rules, not software-enforced spending limits.
+- Update this roadmap at each decision; keep detailed experiments in `review/`. At closeout update only `progress/Progress.md` (one dated entry per day: work, challenges, next step). These are planning rules, not software-enforced spending limits.

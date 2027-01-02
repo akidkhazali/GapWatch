@@ -1,0 +1,17 @@
+GapWatch | Walmart replay | Independent reader exercise
+Date: __________  Initials: ______  Time taken: ______
+
+Use the configured Windows PC. Work without coaching or the README.
+Keep the replay open while answering. Note any help or confusing steps.
+
+1. Double-click Open Walmart Case.cmd.
+2. Compare the excerpts under Forecast. Trace both ranges to the linked
+   filings, record their row labels, and calculate the midpoint change.
+3. In Market, record Walmart's lead over SPY at both times. In What if?,
+   try the assumptions and note which makes the biggest difference and why.
+4. In Missing evidence, remove the November range, note what the app reports
+   and why, then restore it.
+5. Pick one of five choices per question in Reader quiz. Before submitting,
+   separately explain in your own words why the verdict is withheld.
+   Share that explanation and your downloaded first submission privately with
+   the owner, along with elapsed time, any help, and anything confusing.
